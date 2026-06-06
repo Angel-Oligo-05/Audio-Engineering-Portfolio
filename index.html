@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angel — Audio Engineering Student</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ════════════════════════════ NAVIGATION ═══════════════════════════ -->
+  <nav class="nav">
+    <div class="nav__logo">
+      Angel <span class="nav__dot">✦</span>
+    </div>
+    <div class="nav__links">
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#contact" class="nav__cta">Hire me</a>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════ HERO SECTION ════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__photo-wrap">
+      <div class="hero__photo">
+        <img src="adel.jpg" alt="Angel" />
+      </div>
+      <div class="hero__photo-tag"></div>
+    </div>
+
+    <div class="hero__info">
+      <h1 class="hero__title">Hi there,<br/>I'm <em>Angel!</em></h1>
+      <p class="hero__bio">
+        I’m an IT student specializing in multimedia arts and animation, but this term, 
+        I'm diving into the world of sound! This portfolio is a compilation of my work, 
+        mixing technical skills with creative beats to showcase my projects in audio engineering.
+      </p>
+      <div class="hero__badges">
+        <span class="badge">ANGEL MAY H. OLIGO</span>
+        <span class="badge">INF237-MAA</span>
+        <span class="badge">CTAUDIOL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ PROJECTS SECTION ════════════════════ -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <h2 class="section-title">The Mix Session</h2>
+      <p class="section-sub">Click any card to listen to the project walkthrough</p>
+    </div>
+
+    <div class="grid">
+
+      <!-- 🌟 FEATURED CARD: Full Width 50/50 Split Screen View -->
+      <article class="card card--featured" onclick="openModal('SOUNF.mp4')">
+        <div class="card__thumb">
+          <img src="title.png" alt="Featured Track Layout"/>
+          <div class="card__play">
+            <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+          </div>
+        </div>
+        <div class="card__body">
+          <span class="card__time">An original pop track written, produced, and mixed entirely by me.</span>
+          <h3 class="card__title card__title--large">SOUND OF MY SOUL</h3>
+        </div>
+      </article>
+
+      <!-- Assignment 1: REMIX -->
+      <article class="card" onclick="openModal('REMIX.mov')">
+        <div class="card__thumb">
+          <img src="rm.png" alt="Remix Project Set"/>
+          <div class="card__play"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+        </div>
+        <div class="card__body">
+          <span class="card__time">High-energy tracks rebuilt for the club floor</span>
+          <h3 class="card__title">REMIX</h3>
+        </div>
+      </article>
+
+      <!-- Assignment 2: MEDLEY -->
+      <article class="card" onclick="openModal('MEDLEY.m4a')">
+        <div class="card__thumb">
+          <img src="medley.png" alt="Medley Production Graphic"/>
+          <div class="card__play"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+        </div>
+        <div class="card__body">
+          <span class="card__time">A smooth, continuous flow of late-night chill RnB</span>
+          <h3 class="card__title">MEDLEY</h3>
+        </div>
+      </article>
+
+      <!-- Assignment 3: CUT-UP -->
+      <article class="card" onclick="openModal('CUT-UP.mov')">
+        <div class="card__thumb">
+          <img src="cut-up.png" alt="Cut-Up Waveform Editing"/>
+          <div class="card__play"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+        </div>
+        <div class="card__body">
+          <span class="card__time">Chopping up bright pop hooks into a brand new groove</span>
+          <h3 class="card__title">CUT-UP</h3>
+        </div>
+      </article>
+
+      <!-- Assignment 4: BEAT MATCHING -->
+      <article class="card" onclick="openModal('BEAT MATCHING.mov')">
+        <div class="card__thumb">
+          <img src="bm.png" alt="Beat Matching Session UI"/>
+          <div class="card__play"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+        </div>
+        <div class="card__body">
+          <span class="card__time">Locking in the perfect rhythm transition between two chill RnB tracks</span>
+          <h3 class="card__title">BEAT MATCHING</h3>
+        </div>
+      </article>
+
+      <!-- Assignment 5: MASHUP -->
+      <article class="card" onclick="openModal('MASHUP.mov')">
+        <div class="card__thumb">
+          <img src="ms.png" alt="Mashup Arrangement Deck"/>
+          <div class="card__play"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+        </div>
+        <div class="card__body">
+          <span class="card__time">Blending iconic pop culture drops with a high-energy beat</span>
+          <h3 class="card__title">MASHUP</h3>
+        </div>
+      </article>
+
+      <!-- Assignment 6: DUBBING -->
+      <article class="card" onclick="openModal('DUB.mov')">
+        <div class="card__thumb">
+          <img src="db.png" alt="Anime Dubbing Audio Interface"/>
+          <div class="card__play"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg></div>
+        </div>
+        <div class="card__body">
+          <span class="card__time">Testing my voice sync and mixing skills on a heavy anime scene</span>
+          <h3 class="card__title">DUBBING</h3>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ SOCIALS ONLY FOOTER ════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact__card">
+      <div class="socials">
+        <p class="socials__label">Find me on</p>
+        <div class="socials__links">
+
+          <a href="https://www.instagram.com/hr.adel_?igsh=NDMza283dmgwMm0w&utm_source=qr" target="_blank" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            hr.adel_
+          </a>
+
+          <a href="https://www.facebook.com/share/1BNwZtzF4F/?mibextid=wwXIfr" target="_blank" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Angel Oligo
+          </a>
+
+          <a href="https://www.tiktok.com/@hera.del_?is_from_webapp=1&sender_device=pc" target="_blank" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.06-2.89-.44-4.14-1.17-.36-.21-.7-.45-1.02-.71v6.72c.01 2.92-1.31 5.83-3.91 7.21-2.49 1.35-5.72 1.41-8.28-.08-2.5-1.42-3.83-4.28-3.6-7.16.2-2.97 2.22-5.71 5.11-6.47 1.12-.3 2.3-.3 3.43-.01v4.03c-.8-.23-1.68-.2-2.44.22-1.14.59-1.84 1.81-1.78 3.1.05 1.49 1.16 2.85 2.64 3.09 1.5.28 3.14-.55 3.69-1.98.18-.47.25-.97.24-1.48V.02z"/></svg>
+            @hera.del_
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════ VIDEO MODAL SYSTEM ═══════════════════ -->
+  <div class="modal-overlay" id="modal" onclick="closeModal(event)">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal(event)">✕</button>
+      <div class="modal-video">
+        <video id="modal-video-player" controls playsinline style="display: none; width: 100%; height: 100%;">
+          <source id="modal-video-source" src="" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <iframe id="modal-iframe" src="" frameborder="0" allowfullscreen allow="autoplay; encrypted-media" style="display: none; width: 100%; height: 100%;"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
